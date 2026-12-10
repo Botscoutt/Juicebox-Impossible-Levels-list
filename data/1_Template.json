@@ -8,11 +8,5 @@
     "percentToQualify": 100,
     "password": "Not Copyable",
     "records": [
-        {
-            "user": "Ignore this",
-            "link": "and this",
-            "percent": 1,
-            "hz": 1,
-        }
     ]
 }
