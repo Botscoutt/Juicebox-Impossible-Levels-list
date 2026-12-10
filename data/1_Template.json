@@ -1,5 +1,5 @@
 {
-    "id": ID is put here,
+    "id": 1,
     "name": "This is the name of the level",
     "author": "Everything will be Juicebox anyway",
     "creators": ["Juicebox", "Perchange more creaotors", "Hopefully"],
@@ -11,8 +11,8 @@
         {
             "user": "Ignore this",
             "link": "and this",
-            "percent": and this,
-            "hz": and this
+            "percent": 1,
+            "hz": 1,
         }
     ]
 }
